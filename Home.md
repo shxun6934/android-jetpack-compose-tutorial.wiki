@@ -1,5 +1,5 @@
 Welcome to the android-jetpack-compose-tutorial wiki!
 
-![dark theme](https://raw.github.com/wiki/shxun6934/android-jetpack-compose-tutorial/images/compose-tutorial__dark.gif)
+<img src='https://raw.githubusercontent.com/wiki/shxun6934/android-jetpack-compose-tutorial/images/compose-tutorial__light.gif' width=300 />
 
-![light theme](https://raw.github.com/wiki/shxun6934/android-jetpack-compose-tutorial/images/compose-tutorial__light.gif)
+<img src='https://raw.githubusercontent.com/wiki/shxun6934/android-jetpack-compose-tutorial/images/compose-tutorial__dark.gif' width=300 />
